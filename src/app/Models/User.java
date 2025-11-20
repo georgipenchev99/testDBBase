@@ -8,6 +8,7 @@ package app.Models;
  *
  * @author ivaylo.d.dimitrov
  */
+//test change
 public class User {
     private int userId;
     private String username;
